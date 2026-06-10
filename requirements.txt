@@ -1,0 +1,21 @@
+# Flowers Classification — Transfer Learning (MobileNetV2 + ImageNet)
+# Install with:  pip install -r requirements.txt
+
+# Core deep-learning framework (GPU version recommended; swap for tensorflow-cpu if no GPU)
+tensorflow>=2.14.0
+
+# Scientific computing & array operations
+numpy>=1.23.0
+
+# Data visualisation
+matplotlib>=3.6.0
+seaborn>=0.12.0
+
+# Evaluation metrics (precision, recall, F1, confusion matrix)
+scikit-learn>=1.2.0
+
+# Interactive Web Application Framework
+streamlit>=1.28.0
+
+# Image processing
+Pillow>=9.0.0
